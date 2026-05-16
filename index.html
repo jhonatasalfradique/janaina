@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cirurgia Oncológica Negada pelo Plano? | Dra. Janaina Reis</title>
+<meta name="description" content="Plano de saúde negou sua cirurgia oncológica? Análise técnica imediata e ação judicial com pedido de urgência. Dra. Janaina Reis — Direito da Saúde há mais de 10 anos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1708746653883651');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1708746653883651&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<style>
+  :root {
+    --navy: #1B2A4A;
+    --navy-deep: #0F1A2E;
+    --navy-light: #2A3F6A;
+    --cream: #FAF8F5;
+    --cream-dark: #F0EDE8;
+    --sage: #8FA68E;
+    --sage-light: #B8CBB7;
+    --sage-muted: #E8EFE8;
+    --gold: #C4A35A;
+    --gold-light: #D4BC82;
+    --burgundy: #6B2D3E;
+    --burgundy-light: #8A3A50;
+    --white: #FFFFFF;
+    --text-primary: #1A1A1A;
+    --text-secondary: #4A4A4A;
+    --text-muted: #7A7A7A;
+    --border: #E0DDD8;
+    --shadow-sm: 0 1px 3px rgba(27,42,74,0.06);
+    --shadow-md: 0 4px 16px rgba(27,42,74,0.08);
+    --shadow-lg: 0 8px 32px rgba(27,42,74,0.12);
+    --shadow-xl: 0 16px 48px rgba(27,42,74,0.16);
+    --radius-sm: 6px;
+    --radius-md: 12px;
+    --radius-lg: 20px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text-primary);
+    background: var(--cream);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  /* ========== UTILITY ========== */
+  .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+  .container-narrow { max-width: 800px; margin: 0 auto; padding: 0 24px; }
+
+  /* ========== FLOATING CTA MOBILE ========== */
+  .floating-cta {
+    display: none;
+    position: fixed;
+    bottom: 0; left: 0; right: 0;
+    padding: 12px 20px;
+    background: var(--white);
+    border-top: 1px solid var(--border);
+    box-shadow: 0 -4px 20px rgba(0,0,0,0.1);
+    z-index: 100;
+    animation: slideUp 0.4s ease;
+  }
+  .floating-cta .btn-primary { width: 100%; font-size: 0.95rem; padding: 14px 24px; }
+  @keyframes slideUp { from { transform: translateY(100%); } to { transform: translateY(0); } }
+
+  /* ========== NAVBAR ========== */
+  .navbar {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    padding: 12px 0;
+    background: rgba(15,26,46,0.97);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    z-index: 50;
+    transition: all 0.3s ease;
+  }
+  .navbar.scrolled { padding: 8px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.2); }
+  .navbar .container { display: flex; align-items: center; justify-content: space-between; }
+  .nav-logo { display: flex; align-items: center; }
+  .nav-logo img { height: 40px; width: auto; display: block; }
+  .nav-cta {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 10px 22px;
+    background: var(--white);
+    color: var(--navy);
+    font-size: 0.85rem; font-weight: 500;
+    text-decoration: none; border-radius: 50px;
+    transition: all 0.3s ease; letter-spacing: 0.01em;
+  }
+  .nav-cta:hover { background: var(--cream); transform: translateY(-1px); box-shadow: var(--shadow-md); }
+  .nav-cta svg { width: 16px; height: 16px; }
+
+  /* ========== HERO ========== */
+  .hero {
+    padding: 160px 0 100px;
+    position: relative; overflow: hidden;
+    background: var(--navy-deep);
+    color: var(--white);
+  }
+  .hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: url('images/office.png') center/cover no-repeat;
+    opacity: 0.08;
+    pointer-events: none;
+  }
+  .hero::after {
+    content: '';
+    position: absolute; bottom: 0; left: 0; right: 0;
+    height: 120px;
+    background: linear-gradient(transparent, var(--cream));
+    pointer-events: none;
+  }
+  .hero .container {
+    position: relative; z-index: 2;
+    display: flex; flex-direction: column;
+    align-items: center; text-align: center;
+    max-width: 780px;
+  }
+  .hero-content { position: relative; z-index: 2; }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 6px 16px;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.12);
+    color: var(--sage-light);
+    font-size: 0.78rem; font-weight: 500; border-radius: 50px;
+    margin-bottom: 32px; letter-spacing: 0.04em; text-transform: uppercase;
+  }
+  .hero-badge::before {
+    content: ''; width: 7px; height: 7px;
+    background: var(--sage); border-radius: 50%;
+  }
+  .hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.2rem, 4.5vw, 3.2rem);
+    font-weight: 600; line-height: 1.18;
+    color: var(--white); margin-bottom: 24px; letter-spacing: -0.02em;
+  }
+  .hero-subtitle {
+    font-size: 1.1rem; color: rgba(255,255,255,0.7);
+    line-height: 1.8; margin-bottom: 40px; max-width: 580px;
+    margin-left: auto; margin-right: auto;
+  }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: center; }
+  .hero-actions .btn-primary { background: var(--white); color: var(--navy); }
+  .hero-actions .btn-primary:hover { background: var(--cream); transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+  .hero-actions .btn-secondary { color: var(--white); border-color: rgba(255,255,255,0.3); }
+  .hero-actions .btn-secondary:hover { background: rgba(255,255,255,0.1); color: var(--white); border-color: rgba(255,255,255,0.5); }
+  .hero-micro {
+    display: flex; align-items: center; gap: 20px; flex-wrap: wrap;
+    margin-top: 36px; padding-top: 28px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    justify-content: center;
+  }
+  .hero-micro span {
+    font-size: 0.82rem; color: rgba(255,255,255,0.5);
+    display: flex; align-items: center; gap: 6px;
+  }
+  .hero-micro svg { width: 14px; height: 14px; color: var(--sage-light); }
+
+  /* ========== BUTTONS ========== */
+  .btn-primary {
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    padding: 16px 32px;
+    background: var(--navy); color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.95rem; font-weight: 500;
+    text-decoration: none; border: none; border-radius: 50px;
+    cursor: pointer; transition: all 0.3s ease; letter-spacing: 0.01em;
+  }
+  .btn-primary:hover { background: var(--navy-light); transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+  .btn-primary svg { width: 18px; height: 18px; }
+  .btn-secondary {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 16px 28px;
+    background: transparent; color: var(--navy);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.95rem; font-weight: 500;
+    text-decoration: none; border: 1.5px solid var(--navy);
+    border-radius: 50px; cursor: pointer; transition: all 0.3s ease;
+  }
+  .btn-secondary:hover { background: var(--navy); color: var(--white); }
+
+  /* ========== RECOGNITION ========== */
+  .recognition { padding: 60px 0 80px; }
+  .recognition-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 48px 56px;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border);
+    position: relative; overflow: hidden;
+  }
+  .recognition-card::before {
+    content: ''; position: absolute; top: 0; left: 0;
+    width: 4px; height: 100%;
+    background: linear-gradient(to bottom, var(--sage), var(--sage-light));
+  }
+  .recognition-card p { font-size: 1.1rem; line-height: 1.85; color: var(--text-secondary); max-width: 680px; }
+  .recognition-card strong { color: var(--navy); font-weight: 600; }
+
+  /* ========== SECTIONS COMMON ========== */
+  .section-label {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 0.75rem; font-weight: 600; color: var(--sage);
+    letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 16px;
+  }
+  .section-label::before { content: ''; width: 24px; height: 1.5px; background: var(--sage); }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    font-weight: 600; color: var(--navy);
+    line-height: 1.25; margin-bottom: 40px; letter-spacing: -0.02em;
+  }
+
+  /* ========== QUALIFICATION ========== */
+  .qualification { padding: 80px 0; }
+  .qual-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-bottom: 32px; }
+  .qual-item {
+    display: flex; gap: 16px; align-items: flex-start;
+    padding: 24px; background: var(--white);
+    border-radius: var(--radius-md); border: 1px solid var(--border);
+    transition: all 0.3s ease;
+  }
+  .qual-item:hover { border-color: var(--sage-light); box-shadow: var(--shadow-sm); }
+  .qual-icon {
+    flex-shrink: 0; width: 40px; height: 40px;
+    background: var(--sage-muted); border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .qual-icon svg { width: 20px; height: 20px; color: var(--navy); }
+  .qual-item p { font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6; }
+  .qual-item strong { color: var(--text-primary); }
+  .qual-note {
+    font-size: 0.85rem; color: var(--text-muted); font-style: italic;
+    padding-top: 8px; border-top: 1px solid var(--border); line-height: 1.6;
+  }
+
+  /* ========== LAW ========== */
+  .law-section { padding: 80px 0; background: var(--white); }
+  .law-header {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 60px; align-items: center; margin-bottom: 56px;
+  }
+  .law-header-text p { font-size: 1.05rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 24px; }
+  .law-bases { display: flex; flex-direction: column; gap: 12px; margin-top: 24px; }
+  .law-base {
+    display: flex; align-items: center; gap: 12px;
+    padding: 14px 20px; background: var(--cream);
+    border-radius: var(--radius-sm);
+    font-size: 0.92rem; color: var(--text-secondary); line-height: 1.5;
+  }
+  .law-base strong { color: var(--navy); font-weight: 600; }
+  .law-base-arrow { flex-shrink: 0; width: 20px; height: 20px; color: var(--gold); }
+  .law-image { border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md); }
+  .law-image img { width: 100%; height: 380px; object-fit: cover; display: block; }
+  .law-disclaimer { font-size: 0.82rem; color: var(--text-muted); font-style: italic; margin-top: 16px; line-height: 1.6; }
+
+  .denials-subtitle {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.35rem; font-weight: 500; color: var(--navy);
+    margin-bottom: 32px; letter-spacing: -0.01em;
+  }
+  .denials-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; }
+  .denial-card {
+    padding: 28px; background: var(--cream);
+    border-radius: var(--radius-md); border-left: 3px solid var(--gold);
+    transition: all 0.3s ease;
+  }
+  .denial-card:hover { box-shadow: var(--shadow-sm); transform: translateY(-2px); }
+  .denial-quote {
+    font-size: 0.88rem; font-weight: 600; color: var(--navy);
+    margin-bottom: 12px; line-height: 1.4;
+    display: flex; align-items: flex-start; gap: 8px;
+  }
+  .denial-quote::before {
+    content: '\201C'; font-family: 'Playfair Display', serif;
+    font-size: 1.6rem; color: var(--gold); line-height: 1; flex-shrink: 0;
+  }
+  .denial-card p { font-size: 0.9rem; color: var(--text-secondary); line-height: 1.7; }
+
+  /* ========== TIME ========== */
+  .time-section { padding: 80px 0; position: relative; }
+  .time-content { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+  .time-visual { position: relative; display: flex; align-items: center; justify-content: center; }
+  .time-circle {
+    width: 260px; height: 260px; border-radius: 50%;
+    background: var(--navy);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    color: var(--white); text-align: center;
+    box-shadow: var(--shadow-xl); position: relative;
+  }
+  .time-circle::after {
+    content: ''; position: absolute; inset: -16px;
+    border-radius: 50%; border: 1.5px dashed var(--sage-light);
+    animation: spin 30s linear infinite;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .time-circle .big { font-family: 'Playfair Display', serif; font-size: 2.8rem; font-weight: 600; line-height: 1; margin-bottom: 4px; }
+  .time-circle .label { font-size: 0.82rem; opacity: 0.75; letter-spacing: 0.05em; text-transform: uppercase; font-weight: 300; }
+  .time-circle .sublabel { font-size: 0.75rem; opacity: 0.55; margin-top: 4px; }
+  .time-text h2 { margin-bottom: 20px; }
+  .time-text p { font-size: 1.05rem; color: var(--text-secondary); line-height: 1.85; margin-bottom: 16px; }
+
+  /* ========== PROCESS ========== */
+  .process-section {
+    padding: 80px 0; background: var(--navy-deep);
+    color: var(--white); position: relative; overflow: hidden;
+  }
+  .process-section::before {
+    content: ''; position: absolute; top: -100px; left: -100px;
+    width: 400px; height: 400px;
+    background: radial-gradient(circle, rgba(143,166,142,0.08) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .process-section .section-label { color: var(--sage-light); }
+  .process-section .section-label::before { background: var(--sage-light); }
+  .process-section .section-title { color: var(--white); }
+  .process-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 48px; }
+  .process-step {
+    padding: 32px 24px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: var(--radius-md);
+    position: relative; transition: all 0.3s ease;
+  }
+  .process-step:hover { background: rgba(255,255,255,0.08); transform: translateY(-4px); }
+  .step-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem; font-weight: 600; color: var(--gold);
+    opacity: 0.6; line-height: 1; margin-bottom: 16px;
+  }
+  .step-title { font-weight: 600; font-size: 1rem; margin-bottom: 12px; color: var(--white); line-height: 1.3; }
+  .process-step p { font-size: 0.88rem; color: rgba(255,255,255,0.65); line-height: 1.7; }
+
+  /* ========== AUTHORITY ========== */
+  .authority-section { padding: 80px 0; background: var(--white); }
+  .authority-grid { display: grid; grid-template-columns: 380px 1fr; gap: 60px; align-items: start; }
+  .authority-photo {
+    border-radius: var(--radius-lg); overflow: hidden;
+    box-shadow: var(--shadow-lg); position: sticky; top: 120px;
+  }
+  .authority-photo img { width: 100%; height: 520px; object-fit: cover; object-position: center top; display: block; }
+  .authority-info h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem; font-weight: 600; color: var(--navy);
+    margin-bottom: 6px; letter-spacing: -0.01em;
+  }
+  .authority-role {
+    font-size: 0.88rem; color: var(--sage); font-weight: 500;
+    letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 24px;
+  }
+  .authority-info > p { font-size: 1.05rem; color: var(--text-secondary); line-height: 1.85; margin-bottom: 16px; }
+  .authority-oab {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 8px 18px; background: var(--cream); border-radius: var(--radius-sm);
+    font-size: 0.85rem; color: var(--text-muted); font-weight: 500;
+    margin-top: 8px; margin-bottom: 28px;
+  }
+  .authority-credentials { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+  .credential-tag {
+    padding: 8px 16px; background: var(--sage-muted);
+    color: var(--navy); font-size: 0.82rem; font-weight: 500; border-radius: 50px;
+  }
+
+  /* ========== DECISIONS ========== */
+  .decisions-section { padding: 80px 0; }
+  .decisions-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 40px; }
+  .decision-card {
+    background: var(--white); border-radius: var(--radius-md);
+    padding: 32px; border: 1px solid var(--border);
+    position: relative; transition: all 0.3s ease;
+  }
+  .decision-card:hover { box-shadow: var(--shadow-md); transform: translateY(-3px); }
+  .decision-card-header {
+    display: flex; align-items: center; gap: 12px;
+    margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid var(--border);
+  }
+  .decision-icon { flex-shrink: 0; width: 44px; height: 44px; }
+  .decision-icon img { width: 100%; height: 100%; object-fit: contain; }
+  .decision-tribunal { font-size: 0.78rem; color: var(--text-muted); font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; }
+  .decision-card h4 { font-size: 0.85rem; font-weight: 600; color: var(--navy); margin-bottom: 4px; text-transform: uppercase; letter-spacing: 0.03em; }
+  .decision-card .case-desc { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.65; margin-bottom: 16px; }
+  .decision-result {
+    display: flex; align-items: center; gap: 8px;
+    padding: 10px 14px; background: var(--sage-muted);
+    border-radius: var(--radius-sm);
+    font-size: 0.85rem; color: var(--navy); font-weight: 500; line-height: 1.5;
+  }
+  .decision-result svg { width: 16px; height: 16px; color: var(--sage); flex-shrink: 0; }
+  .decisions-disclaimer {
+    text-align: center; font-size: 0.82rem; color: var(--text-muted);
+    font-style: italic; margin-top: 28px; line-height: 1.6;
+  }
+
+  /* ========== FORM ========== */
+  .form-section {
+    padding: 80px 0;
+    background-image: url('images/gradient-bg.png');
+    background-size: cover; background-position: center;
+    position: relative;
+  }
+  .form-section::before {
+    content: ''; position: absolute; inset: 0;
+    background: linear-gradient(135deg, rgba(250,248,245,0.92), rgba(232,239,232,0.88));
+  }
+  .form-wrapper {
+    position: relative; z-index: 2;
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 48px; align-items: start;
+  }
+  .form-info h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem; font-weight: 600; color: var(--navy);
+    line-height: 1.25; margin-bottom: 16px;
+  }
+  .form-info > p { font-size: 1rem; color: var(--text-secondary); line-height: 1.75; margin-bottom: 28px; }
+  .form-trust { display: flex; flex-direction: column; gap: 14px; }
+  .form-trust-item { display: flex; align-items: center; gap: 12px; font-size: 0.9rem; color: var(--text-secondary); }
+  .form-trust-item svg { width: 20px; height: 20px; color: var(--sage); flex-shrink: 0; }
+  .form-card {
+    background: var(--white); border-radius: var(--radius-lg);
+    padding: 40px; box-shadow: var(--shadow-lg);
+    border: 1px solid rgba(224,221,216,0.5);
+  }
+  .form-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem; font-weight: 500; color: var(--navy);
+    margin-bottom: 28px; text-align: center;
+  }
+  .form-group { margin-bottom: 18px; }
+  .form-group label { display: block; font-size: 0.85rem; font-weight: 500; color: var(--text-primary); margin-bottom: 6px; }
+  .form-group input, .form-group select, .form-group textarea {
+    width: 100%; padding: 12px 16px;
+    border: 1.5px solid var(--border); border-radius: var(--radius-sm);
+    font-family: 'DM Sans', sans-serif; font-size: 0.92rem;
+    color: var(--text-primary); background: var(--white);
+    transition: border-color 0.2s ease; outline: none;
+  }
+  .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--navy); }
+  .form-group textarea { resize: vertical; min-height: 70px; }
+  .form-group select {
+    cursor: pointer; appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%237A7A7A' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat; background-position: right 14px center; padding-right: 36px;
+  }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .form-submit { margin-top: 24px; }
+  .form-submit .btn-primary { width: 100%; justify-content: center; }
+  .form-disclaimer {
+    text-align: center; font-size: 0.78rem; color: var(--text-muted);
+    margin-top: 14px; line-height: 1.5;
+    display: flex; align-items: center; justify-content: center; gap: 6px;
+  }
+  .form-disclaimer svg { width: 12px; height: 12px; }
+
+  /* ========== FAQ ========== */
+  .faq-section { padding: 80px 0; background: var(--white); }
+  .faq-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 40px; }
+  .faq-item {
+    padding: 24px 28px; background: var(--cream);
+    border-radius: var(--radius-md); cursor: pointer;
+    transition: all 0.3s ease; border: 1px solid transparent;
+  }
+  .faq-item:hover { border-color: var(--border); }
+  .faq-item.active { border-color: var(--sage-light); background: var(--white); }
+  .faq-question {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    font-size: 0.95rem; font-weight: 600; color: var(--navy); line-height: 1.4;
+  }
+  .faq-question svg { flex-shrink: 0; width: 20px; height: 20px; color: var(--sage); transition: transform 0.3s ease; }
+  .faq-item.active .faq-question svg { transform: rotate(180deg); }
+  .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.3s ease; }
+  .faq-item.active .faq-answer { max-height: 300px; padding-top: 16px; }
+  .faq-answer p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.75; }
+
+  /* ========== FINAL CTA ========== */
+  .final-cta { padding: 100px 0; position: relative; overflow: hidden; }
+  .final-cta-bg { position: absolute; inset: 0; z-index: 0; }
+  .final-cta-bg img { width: 100%; height: 100%; object-fit: cover; opacity: 0.15; }
+  .final-cta-bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, var(--cream) 30%, rgba(250,248,245,0.7)); }
+  .final-cta-content { position: relative; z-index: 2; text-align: center; max-width: 600px; margin: 0 auto; }
+  .final-cta-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    font-weight: 600; color: var(--navy); line-height: 1.25; margin-bottom: 16px;
+  }
+  .final-cta-content p { font-size: 1rem; color: var(--text-secondary); margin-bottom: 32px; line-height: 1.7; }
+  .final-micro { display: flex; justify-content: center; gap: 20px; margin-top: 20px; flex-wrap: wrap; }
+  .final-micro span { font-size: 0.82rem; color: var(--text-muted); display: flex; align-items: center; gap: 6px; }
+  .final-micro svg { width: 14px; height: 14px; color: var(--sage); }
+
+  /* ========== FOOTER ========== */
+  .footer { padding: 40px 0; border-top: 1px solid var(--border); background: var(--navy-deep); }
+  .footer .container {
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 16px;
+  }
+  .footer-logo img { height: 32px; width: auto; opacity: 0.7; }
+  .footer p { font-size: 0.8rem; color: rgba(255,255,255,0.5); line-height: 1.5; }
+
+  /* ========== ANIMATIONS ========== */
+  .fade-up { opacity: 0; transform: translateY(28px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .fade-up.visible { opacity: 1; transform: translateY(0); }
+  .fade-up-delay-1 { transition-delay: 0.1s; }
+  .fade-up-delay-2 { transition-delay: 0.2s; }
+  .fade-up-delay-3 { transition-delay: 0.3s; }
+
+  /* ========== RESPONSIVE ========== */
+  @media (max-width: 1024px) {
+    .law-header { grid-template-columns: 1fr; gap: 32px; }
+    .law-image { display: none; }
+    .time-content { grid-template-columns: 1fr; gap: 40px; }
+    .time-visual { order: -1; }
+    .process-steps { grid-template-columns: repeat(2, 1fr); }
+    .authority-grid { grid-template-columns: 1fr; }
+    .authority-photo { position: static; max-width: 380px; }
+    .decisions-grid { grid-template-columns: 1fr; }
+    .form-wrapper { grid-template-columns: 1fr; }
+    .faq-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 768px) {
+    .hero { padding: 130px 0 80px; }
+    .hero-title { font-size: clamp(1.8rem, 6vw, 2.4rem); }
+    .qual-grid { grid-template-columns: 1fr; }
+    .process-steps { grid-template-columns: 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+    .form-card { padding: 28px 24px; }
+    .time-circle { width: 220px; height: 220px; }
+    .time-circle .big { font-size: 2.2rem; }
+    .floating-cta { display: block; }
+    body { padding-bottom: 70px; }
+    .nav-cta { padding: 8px 16px; font-size: 0.8rem; }
+    .nav-logo img { height: 32px; }
+    .recognition-card { padding: 28px 24px; }
+    .hero-actions { flex-direction: column; }
+    .hero-actions .btn-primary, .hero-actions .btn-secondary { width: 100%; justify-content: center; }
+    .footer .container { flex-direction: column; text-align: center; }
+    .hero-micro { gap: 12px; }
+    .hero-micro span { font-size: 0.75rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <a href="#" class="nav-logo">
+      <img src="images/logo.png" alt="Janaina Reis Advocacia — Especialista em Direito Médico e da Saúde">
+    </a>
+    <a href="#formulario" class="nav-cta">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+      Falar com a equipe
+    </a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-content">
+      <h1 class="hero-title">O plano de saúde negou sua cirurgia oncológica?</h1>
+      <p class="hero-subtitle">Analisamos seu caso imediatamente e, quando cabível, entramos com ação para liberar a cirurgia com urgência.</p>
+      <div class="hero-actions">
+        <a href="#formulario" class="btn-primary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+          Quero analisar meu caso
+        </a>
+        <a href="#como-funciona" class="btn-secondary">Como funciona</a>
+      </div>
+      <div class="hero-micro">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg> Análise inicial sem custo</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg> Sigilo profissional</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg> Atendimento em todo o Brasil</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RECOGNITION -->
+<section class="recognition">
+  <div class="container-narrow fade-up">
+    <div class="recognition-card">
+      <p>Se você chegou até aqui, é porque recebeu duas notícias difíceis: o diagnóstico e a negativa do plano. Não vamos prometer o que não depende só de nós. Mas podemos ser diretos: <strong>em casos de câncer, a Justiça costuma decidir rápido quando o caso é apresentado da forma certa.</strong> E é nisso que somos especialistas.</p>
+    </div>
+  </div>
+</section>
+
+<!-- QUALIFICATION -->
+<section class="qualification">
+  <div class="container">
+    <div class="section-label">Quem atendemos</div>
+    <h2 class="section-title fade-up">Esta página é para você se:</h2>
+    <div class="qual-grid">
+      <div class="qual-item fade-up">
+        <div class="qual-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
+        <p><strong>Paciente com diagnóstico oncológico confirmado</strong> — ou familiar/responsável acompanhando o caso.</p>
+      </div>
+      <div class="qual-item fade-up fade-up-delay-1">
+        <div class="qual-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12l2 2 4-4"/><path d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div>
+        <p><strong>Plano de saúde ativo</strong> — individual, familiar, empresarial ou coletivo por adesão.</p>
+      </div>
+      <div class="qual-item fade-up fade-up-delay-2">
+        <div class="qual-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg></div>
+        <p><strong>Indicação médica de cirurgia</strong> — prescrição do oncologista indicando a necessidade do procedimento.</p>
+      </div>
+      <div class="qual-item fade-up fade-up-delay-3">
+        <div class="qual-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg></div>
+        <p><strong>Negativa do plano</strong> — por escrito ou verbal — para o procedimento cirúrgico indicado.</p>
+      </div>
+    </div>
+    <p class="qual-note fade-up">Esta frente não atende casos do SUS nem casos sem diagnóstico oncológico confirmado. Para outras demandas em Direito da Saúde, entre em contato pelo canal geral do escritório.</p>
+  </div>
+</section>
+
+<!-- LAW SECTION -->
+<section class="law-section">
+  <div class="container">
+    <div class="section-label">O que a lei diz</div>
+    <div class="law-header">
+      <div class="law-header-text">
+        <h2 class="section-title fade-up">A negativa do plano, em casos de câncer, raramente se sustenta na Justiça.</h2>
+        <p class="fade-up">A Justiça brasileira tem um histórico claro de proteção ao paciente oncológico. O Superior Tribunal de Justiça (STJ) já decidiu, em diversas situações, que <strong>se o médico indicou o tratamento, cabe ao plano cobrir</strong> — e não ao plano decidir qual técnica, qual material ou qual tipo de cirurgia será usado.</p>
+        <div class="law-bases fade-up">
+          <div class="law-base">
+            <svg class="law-base-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            <span>A <strong>Lei 9.656/98</strong>, que regula os planos de saúde no Brasil.</span>
+          </div>
+          <div class="law-base">
+            <svg class="law-base-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            <span>A <strong>Lei 14.454/22</strong>, que estabeleceu que a lista de procedimentos da ANS não é fechada.</span>
+          </div>
+          <div class="law-base">
+            <svg class="law-base-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            <span>As <strong>decisões consolidadas do STJ</strong>, que servem de referência para juízes em todo o país.</span>
+          </div>
+        </div>
+        <p class="law-disclaimer fade-up">Cada caso é único e exige análise individualizada. Os cenários acima não garantem resultado, mas mostram que existe um caminho concreto para questionar a negativa.</p>
+      </div>
+      <div class="law-image fade-up">
+        <img src="images/docs-desk.png" alt="Documentos jurídicos e livros de Direito da Saúde">
+      </div>
+    </div>
+    <h3 class="denials-subtitle fade-up">As negativas mais comuns — e por que costumam cair na Justiça</h3>
+    <div class="denials-grid">
+      <div class="denial-card fade-up">
+        <div class="denial-quote">Esse procedimento não está na lista da ANS.</div>
+        <p>Desde 2022, essa justificativa perdeu força. A lei reconhece que, quando o médico indica o procedimento e não há outra alternativa eficaz, a cobertura pode ser exigida mesmo fora da lista.</p>
+      </div>
+      <div class="denial-card fade-up fade-up-delay-1">
+        <div class="denial-quote">A cirurgia robótica não tem cobertura obrigatória.</div>
+        <p>Quando o médico oncologista indica a técnica robótica como a mais adequada ao caso, há ampla decisão favorável ao paciente nos tribunais brasileiros.</p>
+      </div>
+      <div class="denial-card fade-up fade-up-delay-2">
+        <div class="denial-quote">O material ou a prótese solicitada não está coberto.</div>
+        <p>A escolha do material cirúrgico é decisão do médico — não do plano. Quando o profissional justifica clinicamente a necessidade, o plano dificilmente consegue sustentar a recusa.</p>
+      </div>
+      <div class="denial-card fade-up fade-up-delay-1">
+        <div class="denial-quote">Esse tratamento é experimental ou off-label.</div>
+        <p>Em oncologia, esse argumento vem sendo revisto pelos tribunais. Quando há respaldo científico e prescrição fundamentada, o que o plano chama de "experimental" muitas vezes é o melhor tratamento disponível.</p>
+      </div>
+      <div class="denial-card fade-up fade-up-delay-2">
+        <div class="denial-quote">Ainda está no período de carência.</div>
+        <p>A lei prevê hipóteses de urgência e emergência que afastam a carência. Casos de câncer, pela própria natureza, costumam se enquadrar nessas hipóteses.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TIME SECTION -->
+<section class="time-section">
+  <div class="container">
+    <div class="time-content">
+      <div class="time-visual fade-up">
+        <div class="time-circle">
+          <span class="big">Dias</span>
+          <span class="label">não meses</span>
+          <span class="sublabel">para decisão judicial</span>
+        </div>
+      </div>
+      <div class="time-text">
+        <div class="section-label">Urgência</div>
+        <h2 class="section-title fade-up">Em casos de câncer, o tempo faz parte do tratamento.</h2>
+        <p class="fade-up">O momento certo da cirurgia, o estágio da doença, o risco de a doença avançar — tudo isso é levado em conta pela Justiça quando há um pedido de decisão urgente em casos oncológicos. Por isso, decisões judiciais em câncer costumam sair <strong>em dias, não em meses</strong>.</p>
+        <p class="fade-up">Esperar uma "reanálise" do plano, em muitos casos, significa perder o momento certo da cirurgia indicada pelo seu médico. O caminho judicial existe exatamente para evitar que isso aconteça.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process-section" id="como-funciona">
+  <div class="container">
+    <div class="section-label">Passo a passo</div>
+    <h2 class="section-title fade-up">Como funciona o atendimento</h2>
+    <div class="process-steps">
+      <div class="process-step fade-up">
+        <div class="step-number">01</div>
+        <div class="step-title">Triagem inicial pelo WhatsApp</div>
+        <p>Um membro da equipe entra em contato para confirmar os dados do caso e solicitar a documentação necessária.</p>
+      </div>
+      <div class="process-step fade-up fade-up-delay-1">
+        <div class="step-number">02</div>
+        <div class="step-title">Análise técnica do caso</div>
+        <p>Avaliamos a negativa, a prescrição médica, os laudos e o contrato do plano. Em até 24 horas úteis, retornamos com o diagnóstico jurídico.</p>
+      </div>
+      <div class="process-step fade-up fade-up-delay-2">
+        <div class="step-number">03</div>
+        <div class="step-title">Reunião com a equipe da Dra. Janaina</div>
+        <p>Apresentamos os cenários possíveis, o tempo estimado de cada caminho e os honorários — tudo por escrito, sem pressão.</p>
+      </div>
+      <div class="process-step fade-up fade-up-delay-3">
+        <div class="step-number">04</div>
+        <div class="step-title">Ação judicial com urgência</div>
+        <p>Se você decidir contratar e o caso comportar, ingressamos com a ação imediatamente. Acompanhamos até a cirurgia ser efetivamente realizada.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AUTHORITY -->
+<section class="authority-section">
+  <div class="container">
+    <div class="authority-grid">
+      <div class="authority-photo fade-up">
+        <img src="images/janaina-authority.jpg" alt="Dra. Janaina Reis em seu escritório">
+      </div>
+      <div class="authority-info fade-up">
+        <div class="section-label">Quem cuida do seu caso</div>
+        <h2>Dra. Janaina Reis</h2>
+        <p class="authority-role">Especialista em Direito Médico e da Saúde</p>
+        <p>Advogada com atuação exclusiva em Direito da Saúde há mais de 10 anos. Atende demandas contra operadoras de planos de saúde em todo o território nacional, com experiência específica em casos oncológicos — cirurgias, medicamentos de alto custo, radioterapia, imunoterapia e tratamentos complementares.</p>
+        <p>Sua atuação é focada em resultados: análise técnica rigorosa, ação rápida e acompanhamento do caso até a resolução.</p>
+        <div class="authority-oab">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12l2 2 4-4"/><path d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          OAB/MA Nº 14.674
+        </div>
+        <div class="authority-credentials">
+          <span class="credential-tag">Especialista em Direito Médico</span>
+          <span class="credential-tag">10+ anos de atuação</span>
+          <span class="credential-tag">Atuação em todo o Brasil</span>
+          <span class="credential-tag">Casos oncológicos</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- FORM -->
+<section class="form-section" id="formulario">
+  <div class="container">
+    <div class="form-wrapper">
+      <div class="form-info fade-up">
+        <div class="section-label">Análise do caso</div>
+        <h2>Envie os dados do seu caso. A equipe entra em contato pelo WhatsApp.</h2>
+        <p>Análise inicial sem custo. Após o envio, um membro da equipe vai entrar em contato pelo WhatsApp para confirmar os dados e solicitar a documentação necessária.</p>
+        <div class="form-trust">
+          <div class="form-trust-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+            Sigilo profissional garantido (OAB + LGPD)
+          </div>
+          <div class="form-trust-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+            Análise inicial sem custo ou compromisso
+          </div>
+          <div class="form-trust-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Atendimento em todo o Brasil
+          </div>
+        </div>
+      </div>
+      <div class="form-card fade-up fade-up-delay-1">
+        <h3>Conte sobre o seu caso</h3>
+        <form id="leadForm" onsubmit="handleSubmit(event)">
+          <div class="form-group">
+            <label for="nome">Seu nome completo</label>
+            <input type="text" id="nome" name="nome" required placeholder="Nome e sobrenome">
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="relacao">Você é o paciente ou familiar?</label>
+              <select id="relacao" name="relacao" required>
+                <option value="" disabled selected>Selecione</option>
+                <option value="paciente">Paciente</option>
+                <option value="familiar">Familiar ou responsável</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="whatsapp">WhatsApp com DDD</label>
+              <input type="tel" id="whatsapp" name="whatsapp" required placeholder="(00) 00000-0000">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cidade">Cidade / Estado</label>
+              <input type="text" id="cidade" name="cidade" required placeholder="Ex: São Paulo / SP">
+            </div>
+            <div class="form-group">
+              <label for="diagnostico">Diagnóstico oncológico confirmado?</label>
+              <select id="diagnostico" name="diagnostico" required>
+                <option value="" disabled selected>Selecione</option>
+                <option value="sim">Sim</option>
+                <option value="investigacao">Em investigação</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="cirurgia">Qual cirurgia foi negada pelo plano?</label>
+            <input type="text" id="cirurgia" name="cirurgia" required placeholder="Descreva brevemente o procedimento negado">
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="prescricao">Tem prescrição médica?</label>
+              <select id="prescricao" name="prescricao" required>
+                <option value="" disabled selected>Selecione</option>
+                <option value="sim">Sim</option>
+                <option value="nao">Não</option>
+                <option value="aguardando">Aguardando</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="negativa">A negativa foi formalizada?</label>
+              <select id="negativa" name="negativa" required>
+                <option value="" disabled selected>Selecione</option>
+                <option value="escrito">Por escrito</option>
+                <option value="verbal">Verbal</option>
+                <option value="nao-recebeu">Ainda não recebi</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="tempo">Há quanto tempo recebeu a negativa?</label>
+            <select id="tempo" name="tempo" required>
+              <option value="" disabled selected>Selecione</option>
+              <option value="hoje">Hoje</option>
+              <option value="7dias">Últimos 7 dias</option>
+              <option value="30dias">Últimos 30 dias</option>
+              <option value="mais30">Mais de 30 dias</option>
+            </select>
+          </div>
+          <div class="form-submit">
+            <button type="submit" class="btn-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              Enviar para análise
+            </button>
+          </div>
+          <p class="form-disclaimer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+            Seus dados são tratados com sigilo profissional, conforme a LGPD e o Código de Ética da OAB.
+          </p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section">
+  <div class="container">
+    <div class="section-label">Dúvidas frequentes</div>
+    <h2 class="section-title fade-up">Perguntas que recebemos com frequência</h2>
+    <div class="faq-grid">
+      <div class="faq-item fade-up" onclick="toggleFaq(this)">
+        <div class="faq-question">Em quanto tempo a cirurgia pode ser autorizada após a ação?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></div>
+        <div class="faq-answer"><p>Em casos oncológicos com documentação completa, decisões judiciais costumam sair em poucos dias após a propositura da ação. O prazo exato depende do tribunal e da urgência demonstrada.</p></div>
+      </div>
+      <div class="faq-item fade-up fade-up-delay-1" onclick="toggleFaq(this)">
+        <div class="faq-question">Já paguei a cirurgia particular. Posso pedir reembolso?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></div>
+        <div class="faq-answer"><p>Sim, é uma frente comum. Quando a negativa indevida obrigou a família a custear o procedimento, é possível pleitear judicialmente o ressarcimento. Avaliamos cada caso individualmente.</p></div>
+      </div>
+      <div class="faq-item fade-up" onclick="toggleFaq(this)">
+        <div class="faq-question">O plano negou a cirurgia robótica. Tenho como reverter?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></div>
+        <div class="faq-answer"><p>É uma das negativas mais frequentes em oncologia — e há decisões favoráveis consolidadas, especialmente quando o médico justifica clinicamente a indicação. Cada caso depende da documentação.</p></div>
+      </div>
+      <div class="faq-item fade-up fade-up-delay-1" onclick="toggleFaq(this)">
+        <div class="faq-question">O plano disse que vai "reanalisar". Espero ou procuro vocês agora?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></div>
+        <div class="faq-answer"><p>Você pode fazer as duas coisas em paralelo. A análise jurídica não impede a tratativa administrativa, e nos permite agir imediatamente caso a "reanálise" venha negativa.</p></div>
+      </div>
+      <div class="faq-item fade-up" onclick="toggleFaq(this)">
+        <div class="faq-question">E se eu não tenho a negativa por escrito?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></div>
+        <div class="faq-answer"><p>Orientamos você a solicitar formalmente. A negativa escrita fortalece o caso, mas existem caminhos para documentar a recusa verbal quando necessário.</p></div>
+      </div>
+      <div class="faq-item fade-up fade-up-delay-1" onclick="toggleFaq(this)">
+        <div class="faq-question">Quanto custa contratar o escritório?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></div>
+        <div class="faq-answer"><p>A análise inicial é sem custo. Os honorários, quando há contratação, são apresentados de forma transparente, por escrito, antes de qualquer compromisso.</p></div>
+      </div>
+      <div class="faq-item fade-up" onclick="toggleFaq(this)">
+        <div class="faq-question">Vocês atendem em qual estado?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></div>
+        <div class="faq-answer"><p>Em todo o território nacional. O atendimento é feito de forma remota, com toda a documentação tratada digitalmente.</p></div>
+      </div>
+      <div class="faq-item fade-up fade-up-delay-1" onclick="toggleFaq(this)">
+        <div class="faq-question">Meu plano é empresarial. Vocês atendem?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></div>
+        <div class="faq-answer"><p>Sim. Atendemos planos individuais, familiares, empresariais e coletivos por adesão.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="final-cta-bg">
+    <img src="images/office.png" alt="">
+    <div></div>
+  </div>
+  <div class="container">
+    <div class="final-cta-content fade-up">
+      <h2>Você não precisa esperar a próxima negativa do plano para agir.</h2>
+      <p>Envie os dados do seu caso. A equipe entra em contato pelo WhatsApp.</p>
+      <a href="#formulario" class="btn-primary">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+        Quero analisar meu caso
+      </a>
+      <div class="final-micro">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg> Atendimento por WhatsApp</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg> Análise inicial sem custo</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg> Sigilo profissional</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-logo">
+      <img src="images/logo.png" alt="Janaina Reis Advocacia">
+    </div>
+    <p>© 2026 Janaina Reis Advocacia · Especialista em Direito Médico e da Saúde<br>OAB/MA Nº 14.674 · CNPJ 34.056.039/0001-42<br>Este site tem caráter informativo e não constitui publicidade para captação de clientes.</p>
+  </div>
+</footer>
+
+<!-- FLOATING CTA MOBILE -->
+<div class="floating-cta" id="floatingCta">
+  <a href="#formulario" class="btn-primary">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+    Quero analisar meu caso
+  </a>
+</div>
+
+<script>
+  // Navbar scroll
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => { navbar.classList.toggle('scrolled', window.scrollY > 60); });
+
+  // Floating CTA
+  const floatingCta = document.getElementById('floatingCta');
+  const heroSection = document.querySelector('.hero');
+  const formSection = document.getElementById('formulario');
+  function updateFloatingCta() {
+    if (window.innerWidth > 768) { floatingCta.style.display = 'none'; return; }
+    const heroBottom = heroSection.getBoundingClientRect().bottom;
+    const formTop = formSection.getBoundingClientRect().top;
+    floatingCta.style.display = (heroBottom < 0 && formTop > window.innerHeight) ? 'block' : 'none';
+  }
+  window.addEventListener('scroll', updateFloatingCta);
+  window.addEventListener('resize', updateFloatingCta);
+
+  // FAQ
+  function toggleFaq(el) {
+    const wasActive = el.classList.contains('active');
+    el.parentElement.querySelectorAll('.faq-item').forEach(item => item.classList.remove('active'));
+    if (!wasActive) el.classList.add('active');
+  }
+
+  // Scroll animations
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+  // Form
+  function handleSubmit(e) {
+    e.preventDefault();
+    const data = new FormData(e.target);
+    const entries = Object.fromEntries(data);
+
+    // Labels for select values
+    const relacaoLabel = entries.relacao === 'paciente' ? 'Paciente' : 'Familiar ou responsável';
+    const diagnosticoLabel = entries.diagnostico === 'sim' ? 'Sim' : 'Em investigação';
+    const prescricaoLabels = { sim: 'Sim', nao: 'Não', aguardando: 'Aguardando' };
+    const negativaLabels = { escrito: 'Por escrito', verbal: 'Verbal', 'nao-recebeu': 'Ainda não recebi' };
+    const tempoLabels = { hoje: 'Hoje', '7dias': 'Últimos 7 dias', '30dias': 'Últimos 30 dias', mais30: 'Mais de 30 dias' };
+
+    const message = encodeURIComponent(
+      `Olá, preciso de ajuda no meu caso.\n\n` +
+      `Meu nome é: ${entries.nome}\n` +
+      `Sou: ${relacaoLabel}\n` +
+      `Meu WhatsApp é: ${entries.whatsapp}\n` +
+      `Cidade / Estado: ${entries.cidade}\n` +
+      `Diagnóstico oncológico é: ${diagnosticoLabel}\n` +
+      `Esse foi meu procedimento negado: ${entries.cirurgia}\n` +
+      `Status da minha prescrição médica: ${prescricaoLabels[entries.prescricao] || entries.prescricao}\n` +
+      `Status da negativa: ${negativaLabels[entries.negativa] || entries.negativa}\n` +
+      `Recebi a negativa tem: ${tempoLabels[entries.tempo] || entries.tempo}`
+    );
+
+    // Dispara evento Lead no Meta Pixel
+    if (typeof fbq === 'function') {
+      fbq('track', 'Lead');
+    }
+
+    // Abre WhatsApp
+    window.open(`https://wa.me/5511978392665?text=${message}`, '_blank');
+    e.target.reset();
+  }
+
+  // Phone mask
+  document.getElementById('whatsapp').addEventListener('input', function(e) {
+    let v = e.target.value.replace(/\D/g, '');
+    if (v.length > 11) v = v.slice(0, 11);
+    if (v.length > 6) v = `(${v.slice(0,2)}) ${v.slice(2,7)}-${v.slice(7)}`;
+    else if (v.length > 2) v = `(${v.slice(0,2)}) ${v.slice(2)}`;
+    else if (v.length > 0) v = `(${v}`;
+    e.target.value = v;
+  });
+</script>
+</body>
+</html>
